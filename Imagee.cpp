@@ -23,5 +23,4 @@ int main() {
     Image img("photo.jpg");
     imagefilter(img);
     img.saveImage("photofilter.jpg");
-    return 0;
 }
